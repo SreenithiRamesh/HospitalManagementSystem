@@ -43,8 +43,7 @@ public class HospitalManagementSystem {
                     case 3:
                         // View Doctors
                         doctor.viewDoctors();
-                        System.out.println();
-                        break;
+                        System.out.println();break;
                     case 4:
                         // Book Appointment
                         bookAppointment(patient, doctor, connection, scanner);
